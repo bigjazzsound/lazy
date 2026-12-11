@@ -1,6 +1,6 @@
 return {
   "folke/snacks.nvim",
-  commit = "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
+  commit = "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
   opts = function(_, opts)
     -- I prefer oil.nvim
     opts.explorer = nil
