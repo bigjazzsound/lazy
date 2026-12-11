@@ -1,6 +1,6 @@
 return {
   "NeogitOrg/neogit",
-  commit = "0c367e58fd263505b97659343bbaa66abc0e6515",
+  commit = "cfc6900807fdd7b0da77dfdb4ecba8a3cb06ed9e",
   cmd = "Neogit",
   dependencies = {
     "nvim-lua/plenary.nvim",
