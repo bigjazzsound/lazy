@@ -1,6 +1,6 @@
 return {
   "catppuccin/nvim",
-  commit = "edefef779ab08ce1a4a404713e3012b0d202bd35",
+  commit = "df22a7035ee14966a4d3ed0af104d302d3c73a30",
   name = "catppuccin",
   lazy = false,
   priority = 1000,
